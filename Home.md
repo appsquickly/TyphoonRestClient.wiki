@@ -4,5 +4,5 @@ Welcome to the TyphoonRestClient wiki!
 
 * [Quick Start](QuickStart)
 * [Architecture Overview](ArchitectureOverview)
-* [Frequently Asked Questions](FrequentlyAskedQuestions)
+* [Frequently Asked Questions](Frequently Asked Questions)
 * [Play with Demo]
