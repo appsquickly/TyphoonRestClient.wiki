@@ -222,4 +222,4 @@ Then in some request:
 }
 ```
 
-See [extensions](Extensions) page for more information
+See [extensions](Custom-Serialization) page for more information
