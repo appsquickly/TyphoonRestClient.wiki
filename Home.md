@@ -4,3 +4,4 @@ Welcome to the TyphoonRestClient wiki!
 
 * [Quick Start](Quick-Start)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
+* [Play with demos](https://github.com/appsquickly/TyphoonRestClient-Demos)
