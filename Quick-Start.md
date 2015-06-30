@@ -536,4 +536,4 @@ TRC replaces any arguments inside curly braces in path with values from `pathPar
 
 ## Demo
 
-You can get sourcecode of this Demo [here](http://example.com)
+You can get sourcecode of this Demo [here](https://github.com/appsquickly/TyphoonRestClient-Demos/tree/master/QuickStart)
